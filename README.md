@@ -25,6 +25,8 @@ Workshop participants will be directed to https://teepeemm.github.io/accessibili
 
 We will work through various examples documents exploring those directions.
 
+I will also be coordinating with members of the LaTeX project about which examples to use.
+
 ## Workshop structure:
 <!-- Please provide a sense of how long participants are listening versus actively working versus working in groups or engaging in other interactive activities. -->
 
@@ -47,23 +49,22 @@ This workshop will explore how to
 * use up to date LaTeX to create accessible PDF presentations
 * satisfy accessibility checkers
 * use a screen reader with an accessible PDF
-* accessibly reproduce common LaTeX constructions 
+* accessibly reproduce common LaTeX constructions using modern LaTeX
 
 Attendees should have a laptop with an up to date LaTeX installation
 (compile a document with body  
 \IfFormatAtLeastF{\the\numexpr\number\year-1\relax-\number\month-\number\day}{not }{up to date}  
 if you're not sure).
-Optional suggested installations include https://verapdf.org/software (requires Java), https://pdfix.net (requires Java), https://www.foxit.com/pdf-reader/, and https://www.nvaccess.org/download.
-The first two installations also require a Java installation.
+Optional suggested installations include https://verapdf.org/software (requires Java), https://pdfix.net (requires Java), https://www.foxit.com/pdf-reader/, and https://www.nvaccess.org/download (requires Windows).
 
 ## Short Listing/Abstract:
 <!-- Please provide a 60-word session description that may be published in the chronological schedule and printed publications -->
 The Department of Justice now requires that all documents be accessible.
 This workshop will explore how to
-* use up to date LaTeX to create accessible PDFs and PDF presentations
-* validate that a PDF is accessible
-* use a screen reader with an accessible PDF
-* accessibly reproduce common LaTeX constructions 
+* use up to date LaTeX to create accessible PDFs and PDF presentations,
+* validate that a PDF is accessible,
+* use a screen reader with an accessible PDF, and
+* accessibly reproduce common LaTeX constructions using modern LaTeX
 
 ## Audio-Visual Requirements:
 <!--
@@ -80,4 +81,5 @@ This can include justification for why the session should be run and any other i
 -->
 I have thorough experience with the topic.
 I have converted three textbooks to be accessible PDFs, and gave two presentations on accessible PDFs at the 2026 TUG conference.
-The presentations resulted in two TUGboat articles and an additional case study article with the PDF Association.
+The presentations resulted in two TUGboat articles and an additional case study article (coauthored with Frank Mittelbach of the LaTeX project) with the PDF Association.
+I will also be attending the TUG 2027 conference in July to learn the latest accessibility features.
