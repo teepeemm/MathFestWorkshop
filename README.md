@@ -11,6 +11,7 @@ The requested information follows.
 Numbered items indicate according to which of the mentioned approaches I end up using.
 
 ## Title: Creating accessible PDFs using LaTeX
+(short title was same)
 
 ## Proposal:
 <!-- Please detail how the program will function, any audience engagement planned, and how the program fits into any current trends in mathematics, mathematics education, or other themes. Including co-organizers or potential helpers in your proposal is recommended. -->
