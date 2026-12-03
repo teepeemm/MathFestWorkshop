@@ -43,7 +43,7 @@ Knowing how to use a screen reader to interact with accessible documents.
 ## Full Description:
 <!-- Please include a description of your session for potential attendees; this will be included in web and app listings. -->
 The Department of Justice now requires that all documents be accessible.
-This workshop will explore how to
+We will work through instructions and various examples at https://teepeemm.github.io/accessibility/, exploring how to
 * use up to date LaTeX to create accessible PDFs
 * validate that a PDF is accessible
 * use up to date LaTeX to create accessible PDF presentations
